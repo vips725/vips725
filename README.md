@@ -130,7 +130,20 @@ Orchestrated AI agents with retrieval-augmented generation over custom knowledge
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 🔎 CIN Checker
+Paste CINs & LLPINs, get instant validation with exact errors — listed/unlisted, state, incorporation year, company type, colour-coded segment breakdown and CSV export. Built for CAs, lawyers and business owners.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**[🌐 Live Demo](https://cin-checker-eight.vercel.app)** · [📂 Repo](https://github.com/vips725/cin-checker)
+
+</td>
+<td width="50%" valign="top">
 
 ### ⛓️ Solana Validator Intelligence Engine *(in progress)*
 Real-time validator reliability analytics for Solana — streaming chain data, scoring validator performance, time-series storage.
