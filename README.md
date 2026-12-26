@@ -95,7 +95,7 @@ Orchestrated AI agents with retrieval-augmented generation over custom knowledge
 ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=databricks&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**[🌐 Live Demo](https://multi-agent-base.vercel.app/)** · [🪞 Mirror](https://multi-agent-base-7m8i.vercel.app/) · [📂 Repo](https://github.com/vips725/Multi-Agent-Base)
+**[🌐 Live Demo](https://multi-agent-base-7m8i.vercel.app/)** · [📂 Repo](https://github.com/vips725/Multi-Agent-Base)
 
 </td>
 </tr>
