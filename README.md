@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/Chennai-India-0ea5e9?style=flat-square&logo=googlemaps&logoColor=white" alt="Chennai India" />
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Freelance-f59e0b?style=flat-square&logo=handshake&logoColor=white" alt="Open to work" />
 
-[Home](https://github.com/vips725) · [About](#cvipul-type-abouttxt) · [Projects](#cvipul-dir-projects) · [View source](https://github.com/vips725/vips725)
+[Home](https://github.com/vips725) · [About](#cvipul-type-abouttxt) · [Experience](#cvipul-type-experiencetxt) · [Projects](#cvipul-dir-projects) · [View source](https://github.com/vips725/vips725)
 
 <sub>Full-stack development · Solana blockchain · Applied AI · DevOps</sub>
 
@@ -40,6 +40,36 @@ I don't just write code — I **ship deployed products**: live frontends, micros
 **Availability:** **REMOTE ONLY** — open to remote internships (3–6 months) & freelance clients worldwide 🌍 · 📧 [vipsviper2@gmail.com](mailto:vipsviper2@gmail.com)
 
 <img src="assets/boot.svg" width="100%" alt="Animated System Monitor scrolling through my backend, frontend, AI/blockchain and DevOps stack." />
+
+### `C:\VIPUL> TYPE EXPERIENCE.TXT`
+
+<table>
+<tr>
+<td width="70%" valign="top">
+
+### 💼 Full-Stack Developer Intern — [Skylent Global](https://www.linkedin.com/company/skylentglobal)
+EdTech & career-development company, Bhubaneswar, Odisha — contributed to their production **LMS (Learning Management System)**.
+
+- Shipped LMS features for **admin/student authentication, course creation, lesson-progress tracking, assignment grading, and analytics dashboards**
+- Worked with **Docker, Redis, and Nginx** in the supporting stack
+
+</td>
+<td width="30%" valign="top">
+
+**📅 May – Aug 2026**  
+**📍 Odisha, India**  
+**🌍 Remote**  
+**✅ Completed**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**[🔗 Skylent Global on LinkedIn](https://www.linkedin.com/company/skylentglobal)**
+
+</td>
+</tr>
+</table>
 
 ### `C:\VIPUL> DIR PROJECTS`
 
@@ -142,6 +172,27 @@ databases  = TimescaleDB, PostgreSQL, MongoDB, Redis
 <img src="https://skillicons.dev/icons?i=solana,docker,kubernetes,aws,gcp,postgres,mongodb,redis,kafka,git,github,linux&perline=8" alt="AI blockchain devops skills"/>
 
 </div>
+
+### `C:\VIPUL> TYPE INTERESTS.TXT`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+- ⛓️ **Solana & blockchain infrastructure** — Rust programs, validator reliability, on-chain data
+- 🤖 **AI agents & RAG** — LangGraph orchestration, retrieval over custom knowledge bases
+- 🏗️ **System design & microservices** — Kafka pipelines, Redis GEO, distributed systems
+
+</td>
+<td width="50%" valign="top">
+
+- 🐳 **DevOps & cloud deploys** — Docker, CI/CD, shipping to Render / Vercel / AWS
+- 🌐 **Open source** — building in public, contributing to the Solana ecosystem
+- 🚀 **Shipping products** — deployed, live, and used — not just repos
+
+</td>
+</tr>
+</table>
 
 ### `C:\VIPUL> RENDER SKYLINE.EXE`
 
