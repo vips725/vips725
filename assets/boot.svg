@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Animated system monitor of Vipul's tech stack">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#050816"/><stop offset=".6" stop-color="#12082e"/><stop offset="1" stop-color="#082f2e"/>
+</linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)" stroke="#34d399" stroke-opacity=".4"/>
+<path d="M0 20a20 20 0 0 1 20-20h1160a20 20 0 0 1 20 20v26H0z" fill="#ffffff" opacity=".07"/>
+<circle cx="34" cy="23" r="7" fill="#f87171"/><circle cx="58" cy="23" r="7" fill="#fbbf24"/><circle cx="82" cy="23" r="7" fill="#34d399"/>
+<text x="108" y="30" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#94a3b8">SYSTEM MONITOR — stack.sys · all systems operational</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17">
+<text x="48" y="86" fill="#34d399">BACKEND</text>
+<text x="250" y="86" fill="#cbd5e1">Java · Spring Boot · Node.js · Express · Rust</text>
+<rect x="48" y="96" width="1104" height="12" rx="6" fill="#1e293b"/>
+<rect x="48" y="96" width="0" height="12" rx="6" fill="url(#g1)"><animate attributeName="width" values="0;980;980" keyTimes="0;.4;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="48" y="140" fill="#38bdf8">FRONTEND</text>
+<text x="250" y="140" fill="#cbd5e1">React · Next.js · TypeScript · Tailwind CSS</text>
+<rect x="48" y="150" width="1104" height="12" rx="6" fill="#1e293b"/>
+<rect x="48" y="150" width="0" height="12" rx="6" fill="url(#g2)"><animate attributeName="width" values="0;920;920" keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="48" y="194" fill="#c4b5fd">AI + CHAIN</text>
+<text x="250" y="194" fill="#cbd5e1">LangGraph · LangChain · RAG · Solana · Anchor</text>
+<rect x="48" y="204" width="1104" height="12" rx="6" fill="#1e293b"/>
+<rect x="48" y="204" width="0" height="12" rx="6" fill="url(#g3)"><animate attributeName="width" values="0;860;860" keyTimes="0;.5;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="48" y="248" fill="#fbbf24">DEVOPS</text>
+<text x="250" y="248" fill="#cbd5e1">Docker · Kafka · Redis · PostgreSQL · AWS · CI/CD</text>
+<rect x="48" y="258" width="1104" height="12" rx="6" fill="#1e293b"/>
+<rect x="48" y="258" width="0" height="12" rx="6" fill="url(#g4)"><animate attributeName="width" values="0;900;900" keyTimes="0;.42;1" dur="6s" repeatCount="indefinite"/></rect>
+</g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#64748b">
+<text x="1200" y="308">▸ deployed: Money Manager ▸ AI SaaS ▸ Uber Maps ▸ Multi-Agent AI ▸ Solana Validator Engine (in progress) ▸ remote-only ▸ shipping weekly ▸
+<animate attributeName="x" values="1200;-1500" dur="22s" repeatCount="indefinite"/></text>
+</g>
+</svg>
