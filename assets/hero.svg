@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Vipul Raj Shah — full-stack, Solana and AI engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070b1e"/><stop offset=".45" stop-color="#141038"/><stop offset=".75" stop-color="#2b1055"/><stop offset="1" stop-color="#0b2a4a"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+</linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22c55e"/><stop offset=".6" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity=".09"/>
+</pattern>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="1200" height="440" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="440" rx="26" fill="url(#grid)"/>
+<circle cx="1050" cy="60" r="150" fill="#7c3aed" opacity=".28" filter="url(#glow)"/>
+<circle cx="90" cy="400" r="130" fill="#0ea5e9" opacity=".25" filter="url(#glow)"/>
+<circle cx="620" cy="30" r="80" fill="#ec4899" opacity=".16" filter="url(#glow)"/>
+<!-- isometric 3D cubes -->
+<g opacity=".95">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="4s" repeatCount="indefinite"/>
+<polygon points="980,86 1032,116 980,146 928,116" fill="#38bdf8"/>
+<polygon points="928,116 980,146 980,206 928,176" fill="#0369a1"/>
+<polygon points="1032,116 980,146 980,206 1032,176" fill="#7c3aed"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="5s" repeatCount="indefinite"/>
+<polygon points="1088,196 1124,217 1088,238 1052,217" fill="#f472b6"/>
+<polygon points="1052,217 1088,238 1088,280 1052,259" fill="#9d174d"/>
+<polygon points="1124,217 1088,238 1088,280 1124,259" fill="#6d28d9"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.4s" repeatCount="indefinite"/>
+<polygon points="886,250 914,266 886,282 858,266" fill="#34d399"/>
+<polygon points="858,266 886,282 886,314 858,298" fill="#065f46"/>
+<polygon points="914,266 886,282 886,314 914,298" fill="#0ea5e9"/></g>
+</g>
+<!-- stars -->
+<g fill="#e0f2fe">
+<circle cx="120" cy="60" r="2.4"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="760" cy="52" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="1140" cy="360" r="2.4"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="220" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="840" cy="380" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
+</g>
+<!-- terminal window -->
+<g>
+<rect x="70" y="62" width="760" height="316" rx="18" fill="#050816" opacity=".82"/>
+<rect x="70" y="62" width="760" height="316" rx="18" fill="url(#glass)" stroke="#7dd3fc" stroke-opacity=".45" stroke-width="1.5"/>
+<path d="M70 80a18 18 0 0 1 18-18h724a18 18 0 0 1 18 18v28H70z" fill="#ffffff" opacity=".08"/>
+<circle cx="102" cy="85" r="8" fill="#f87171"/><circle cx="130" cy="85" r="8" fill="#fbbf24"/><circle cx="158" cy="85" r="8" fill="#34d399"/>
+<text x="190" y="92" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#94a3b8">vipul@github: ~/profile — zsh</text>
+<text x="104" y="146" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#34d399">C:\VIPUL&gt; whoami</text>
+<text x="102" y="202" font-family="Verdana,Geneva,sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#name)">VIPUL RAJ SHAH</text>
+<text x="104" y="240" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="21" fill="#e2e8f0">Full-Stack · Solana/Rust · AI Engineer · DevOps</text>
+<text x="104" y="272" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#7dd3fc">Spring Boot + Node.js + React/Next.js + LangGraph/RAG</text>
+<text x="104" y="300" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#f0abfc">🌍 REMOTE ONLY — internships &amp; freelance, worldwide</text>
+<rect x="104" y="322" width="520" height="14" rx="7" fill="#1e293b"/>
+<rect x="104" y="322" width="0" height="14" rx="7" fill="url(#bar)">
+<animate attributeName="width" values="0;520;520;0" keyTimes="0;.55;.85;1" dur="5s" repeatCount="indefinite"/>
+</rect>
+<text x="640" y="335" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#94a3b8">loading awesome…</text>
+<rect x="104" y="348" width="11" height="20" fill="#34d399"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+<text x="960" y="352" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#c4b5fd">build · ship · scale</text>
+<text x="960" y="380" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#64748b">Chennai, India · IST (UTC+5:30)</text>
+</svg>
