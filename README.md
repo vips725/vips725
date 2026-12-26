@@ -132,15 +132,15 @@ Orchestrated AI agents with retrieval-augmented generation over custom knowledge
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 CIN Checker
-Paste CINs & LLPINs, get instant validation with exact errors — listed/unlisted, state, incorporation year, company type, colour-coded segment breakdown and CSV export. Built for CAs, lawyers and business owners.
+### 🌐 Portfolio
+Animated 3D-avatar portfolio — cursor-tracking character, GSAP scroll reveals, physics techstack spheres, project showcase and an AI chatbot that answers questions about me.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 
-**[🌐 Live Demo](https://cin-checker-eight.vercel.app)** · [📂 Repo](https://github.com/vips725/cin-checker)
+**[🌐 Live Demo](https://vips-dev.vercel.app)** · [📂 Repo](https://github.com/vips725/Portfolio)
 
 </td>
 <td width="50%" valign="top">
