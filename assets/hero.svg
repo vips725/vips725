@@ -1,71 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Vipul Raj Shah — full-stack, Solana and AI engineer">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#070b1e"/><stop offset=".45" stop-color="#141038"/><stop offset=".75" stop-color="#2b1055"/><stop offset="1" stop-color="#0b2a4a"/>
-</linearGradient>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
-</linearGradient>
-<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-</linearGradient>
-<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#22c55e"/><stop offset=".6" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
-</linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-<path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity=".09"/>
-</pattern>
-<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-<feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-</defs>
-<rect width="1200" height="440" rx="26" fill="url(#bg)"/>
-<rect width="1200" height="440" rx="26" fill="url(#grid)"/>
-<circle cx="1050" cy="60" r="150" fill="#7c3aed" opacity=".28" filter="url(#glow)"/>
-<circle cx="90" cy="400" r="130" fill="#0ea5e9" opacity=".25" filter="url(#glow)"/>
-<circle cx="620" cy="30" r="80" fill="#ec4899" opacity=".16" filter="url(#glow)"/>
-<!-- isometric 3D cubes -->
-<g opacity=".95">
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="4s" repeatCount="indefinite"/>
-<polygon points="980,86 1032,116 980,146 928,116" fill="#38bdf8"/>
-<polygon points="928,116 980,146 980,206 928,176" fill="#0369a1"/>
-<polygon points="1032,116 980,146 980,206 1032,176" fill="#7c3aed"/></g>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="5s" repeatCount="indefinite"/>
-<polygon points="1088,196 1124,217 1088,238 1052,217" fill="#f472b6"/>
-<polygon points="1052,217 1088,238 1088,280 1052,259" fill="#9d174d"/>
-<polygon points="1124,217 1088,238 1088,280 1124,259" fill="#6d28d9"/></g>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.4s" repeatCount="indefinite"/>
-<polygon points="886,250 914,266 886,282 858,266" fill="#34d399"/>
-<polygon points="858,266 886,282 886,314 858,298" fill="#065f46"/>
-<polygon points="914,266 886,282 886,314 914,298" fill="#0ea5e9"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="540" viewBox="0 0 1040 540" role="img" aria-labelledby="title desc">
+<title id="title">Vipul Raj Shah's personal home page — a late 1990s desktop</title><desc id="desc">Teal desktop, grey beveled windows, pixel lettering, a green terminal and an animated loading bar.</desc>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.05"/></pattern></defs>
+<rect width="1040" height="540" fill="#087e80"/><rect width="1040" height="540" fill="url(#scan)"/>
+<rect x="42" y="36" width="52" height="40" fill="#c0c0c0" stroke="#111"/><rect x="48" y="42" width="40" height="28" fill="#09120e"/><text x="53" y="61" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#82ff97">&gt;_</text><rect x="58" y="78" width="20" height="6" fill="#c0c0c0" stroke="#111"/><text x="68" y="108" text-anchor="middle" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#ffffff">My Computer</text><path d="M40 148 h26 l8 10 h24 v34 h-58 z" fill="#f2d16b" stroke="#111"/><path d="M40 158 h58" stroke="#b8860b"/><text x="68" y="212" text-anchor="middle" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#ffffff">My Projects</text><rect x="46" y="244" width="44" height="54" fill="#ffffff" stroke="#111"/><path d="M54 258 h28 M54 268 h28 M54 278 h18" stroke="#087e80" stroke-width="3"/><text x="68" y="316" text-anchor="middle" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#ffffff">README.TXT</text><rect x="44" y="352" width="48" height="48" fill="#111" stroke="#82ff97"/><text x="52" y="384" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="17" font-weight="bold" fill="#82ff97">◎</text><text x="68" y="420" text-anchor="middle" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#ffffff">SOLANA.EXE</text>
+<rect x="150" y="28" width="852" height="452" fill="#c0c0c0"/><path d="M150 480 V28 H1002" stroke="#ffffff" stroke-width="2" fill="none"/><path d="M1002 28 V480 H150" stroke="#404040" stroke-width="2" fill="none"/>
+<rect x="156" y="34" width="840" height="30" fill="#000080"/><text x="168" y="54" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="15" font-weight="bold" fill="#ffffff">VIPUL.EXE — Personal Home Page</text><g font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" font-weight="bold" fill="#111"><rect x="918" y="39" width="22" height="20" fill="#c0c0c0" stroke="#404040"/><text x="925" y="53">_</text><rect x="944" y="39" width="22" height="20" fill="#c0c0c0" stroke="#404040"/><text x="950" y="53">□</text><rect x="970" y="39" width="22" height="20" fill="#c0c0c0" stroke="#404040"/><text x="976" y="53">×</text></g>
+<text x="168" y="88" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="14" fill="#111">File&#160;&#160;&#160;Edit&#160;&#160;&#160;View&#160;&#160;&#160;Favorites&#160;&#160;&#160;Help</text>
+<rect x="166" y="100" width="820" height="318" fill="#09120e"/><path d="M166 418 V100 H986" stroke="#404040" stroke-width="2" fill="none"/><path d="M986 100 V418 H166" stroke="#ffffff" stroke-width="2" fill="none"/>
+<g font-family="DejaVu Sans Mono, Courier New, monospace" fill="#82ff97">
+<text x="192" y="140" font-size="17">C:\USERS\VIPS725&gt; whoami</text>
+<text x="192" y="196" font-size="44" font-weight="bold" letter-spacing="2">VIPUL RAJ SHAH</text>
+<text x="192" y="232" font-size="18">Full-stack developer. Solana builder. AI engineer.</text>
+<text x="192" y="262" font-size="16" fill="#b8cdbb">Spring Boot / Node.js / React / Rust / LangGraph</text>
+<text x="192" y="312" font-size="17">C:\USERS\VIPS725&gt; status --remote</text>
+<text x="192" y="342" font-size="17" fill="#f2d16b">REMOTE ONLY — internships &amp; freelance, worldwide</text>
+<text x="192" y="388" font-size="17">C:\USERS\VIPS725&gt; <tspan>ship something that matters</tspan><tspan><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite">█</animate></tspan></text>
 </g>
-<!-- stars -->
-<g fill="#e0f2fe">
-<circle cx="120" cy="60" r="2.4"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle>
-<circle cx="760" cy="52" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
-<circle cx="1140" cy="360" r="2.4"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
-<circle cx="60" cy="220" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="840" cy="380" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle>
-</g>
-<!-- terminal window -->
-<g>
-<rect x="70" y="62" width="760" height="316" rx="18" fill="#050816" opacity=".82"/>
-<rect x="70" y="62" width="760" height="316" rx="18" fill="url(#glass)" stroke="#7dd3fc" stroke-opacity=".45" stroke-width="1.5"/>
-<path d="M70 80a18 18 0 0 1 18-18h724a18 18 0 0 1 18 18v28H70z" fill="#ffffff" opacity=".08"/>
-<circle cx="102" cy="85" r="8" fill="#f87171"/><circle cx="130" cy="85" r="8" fill="#fbbf24"/><circle cx="158" cy="85" r="8" fill="#34d399"/>
-<text x="190" y="92" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#94a3b8">vipul@github: ~/profile — zsh</text>
-<text x="104" y="146" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#34d399">C:\VIPUL&gt; whoami</text>
-<text x="102" y="202" font-family="Verdana,Geneva,sans-serif" font-size="58" font-weight="800" letter-spacing="1" fill="url(#name)">VIPUL RAJ SHAH</text>
-<text x="104" y="240" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="21" fill="#e2e8f0">Full-Stack · Solana/Rust · AI Engineer · DevOps</text>
-<text x="104" y="272" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#7dd3fc">Spring Boot + Node.js + React/Next.js + LangGraph/RAG</text>
-<text x="104" y="300" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#f0abfc">🌍 REMOTE ONLY — internships &amp; freelance, worldwide</text>
-<rect x="104" y="322" width="520" height="14" rx="7" fill="#1e293b"/>
-<rect x="104" y="322" width="0" height="14" rx="7" fill="url(#bar)">
-<animate attributeName="width" values="0;520;520;0" keyTimes="0;.55;.85;1" dur="5s" repeatCount="indefinite"/>
-</rect>
-<text x="640" y="335" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#94a3b8">loading awesome…</text>
-<rect x="104" y="348" width="11" height="20" fill="#34d399"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
-</g>
-<text x="960" y="352" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#c4b5fd">build · ship · scale</text>
-<text x="960" y="380" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" fill="#64748b">Chennai, India · IST (UTC+5:30)</text>
+<text x="168" y="452" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="14" fill="#111">Loading the next idea...</text>
+<rect x="166" y="428" width="560" height="28" fill="#ffffff"/><path d="M166 456 V428 H726" stroke="#404040" stroke-width="2" fill="none"/><path d="M726 428 V456 H166" stroke="#ffffff" stroke-width="2" fill="none"/><rect x="196" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="222" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.18s" repeatCount="indefinite"/></rect><rect x="248" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.36s" repeatCount="indefinite"/></rect><rect x="274" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.54s" repeatCount="indefinite"/></rect><rect x="300" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.72s" repeatCount="indefinite"/></rect><rect x="326" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.8999999999999999s" repeatCount="indefinite"/></rect><rect x="352" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.08s" repeatCount="indefinite"/></rect><rect x="378" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.26s" repeatCount="indefinite"/></rect><rect x="404" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.44s" repeatCount="indefinite"/></rect><rect x="430" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.6199999999999999s" repeatCount="indefinite"/></rect><rect x="456" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"/></rect><rect x="482" y="438" width="20" height="16" fill="#000080"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.98s" repeatCount="indefinite"/></rect>
+<text x="748" y="446" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#111">Chennai Institute of Technology</text>
+<text x="748" y="466" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#111">Built to ship.</text>
+<rect x="0" y="492" width="1040" height="48" fill="#c0c0c0"/><path d="M0 540 V492 H1040" stroke="#ffffff" stroke-width="2" fill="none"/><path d="M1040 492 V540 H0" stroke="#404040" stroke-width="2" fill="none"/>
+<rect x="8" y="500" width="104" height="32" fill="#c0c0c0"/><path d="M8 532 V500 H112" stroke="#ffffff" stroke-width="2" fill="none"/><path d="M112 500 V532 H8" stroke="#404040" stroke-width="2" fill="none"/><text x="24" y="522" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="16" font-weight="bold" fill="#111">⊞ Start</text>
+<rect x="124" y="500" width="180" height="32" fill="#e8e8e8"/><path d="M124 532 V500 H304" stroke="#404040" stroke-width="2" fill="none"/><path d="M304 500 V532 H124" stroke="#ffffff" stroke-width="2" fill="none"/><text x="138" y="522" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="14" font-weight="bold" fill="#111">VIPUL.EXE</text>
+<text x="700" y="522" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="13" fill="#111">1998-inspired / 2026-built</text>
+<rect x="884" y="500" width="148" height="32" fill="#c0c0c0"/><path d="M884 532 V500 H1032" stroke="#404040" stroke-width="2" fill="none"/><path d="M1032 500 V532 H884" stroke="#ffffff" stroke-width="2" fill="none"/><text x="902" y="522" font-family="DejaVu Sans Mono, Courier New, monospace" font-size="14" fill="#111">REMOTE · IST</text>
 </svg>
