@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Save window: Ship. Learn. Repeat.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0b2a4a"/><stop offset=".5" stop-color="#2b1055"/><stop offset="1" stop-color="#070b1e"/>
+</linearGradient>
+<linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="210" rx="20" fill="url(#bg)" stroke="#7dd3fc" stroke-opacity=".35"/>
+<path d="M0 20a20 20 0 0 1 20-20h1160a20 20 0 0 1 20 20v24H0z" fill="#ffffff" opacity=".07"/>
+<circle cx="34" cy="22" r="7" fill="#f87171"/><circle cx="58" cy="22" r="7" fill="#fbbf24"/><circle cx="82" cy="22" r="7" fill="#34d399"/>
+<text x="108" y="29" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#94a3b8">save_progress.exe</text>
+<!-- floppy disk, isometric-ish -->
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3s" repeatCount="indefinite"/>
+<polygon points="120,74 210,74 232,96 232,176 120,176" fill="#1d4ed8"/>
+<polygon points="210,74 232,96 232,176 214,158 214,92" fill="#172554"/>
+<rect x="142" y="74" width="62" height="44" fill="#e2e8f0"/>
+<rect x="184" y="82" width="14" height="28" fill="#0f172a"/>
+<rect x="138" y="130" width="76" height="40" rx="4" fill="#f8fafc"/>
+<text x="176" y="156" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#1e3a8a">VRS</text>
+</g>
+<text x="640" y="118" text-anchor="middle" font-family="Verdana,Geneva,sans-serif" font-size="46" font-weight="800" letter-spacing="3" fill="url(#word)">SHIP. LEARN. REPEAT.</text>
+<text x="640" y="154" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#94a3b8">progress saved · next deploy loading…</text>
+<rect x="430" y="168" width="420" height="10" rx="5" fill="#1e293b"/>
+<rect x="430" y="168" width="0" height="10" rx="5" fill="url(#word)">
+<animate attributeName="width" values="0;420;420;0" keyTimes="0;.5;.85;1" dur="4.5s" repeatCount="indefinite"/>
+</rect>
+</svg>
