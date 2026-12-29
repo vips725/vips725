@@ -153,7 +153,7 @@ Real-time validator reliability analytics for Solana — streaming chain data, s
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
 ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black)
 
-[📂 Repo](https://github.com/vips725/Solana_Nodes)
+**[🌐 Live Demo](https://solana-validator.onrender.com)**  . [📂 Repo](https://github.com/vips725/Solana_Nodes)
 
 </td>
 </tr>
